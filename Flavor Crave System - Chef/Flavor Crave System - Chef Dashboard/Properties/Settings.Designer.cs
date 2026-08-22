@@ -8,7 +8,7 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-namespace assignment_chef.Properties
+namespace Flavor_Crave_System___Chef_Dashboard.Properties
 {
 
 

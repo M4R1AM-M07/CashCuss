@@ -4,7 +4,7 @@ using System.Linq;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 
-namespace assignment_chef
+namespace Flavor_Crave_System___Chef_Dashboard
 {
     internal static class Program
     {
@@ -16,7 +16,7 @@ namespace assignment_chef
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            Application.Run(new ChefMainForm());
+            Application.Run(new ChefDashboard());
         }
     }
 }

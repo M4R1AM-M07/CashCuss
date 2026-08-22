@@ -4,10 +4,10 @@
   <PropertyGroup>
     <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
     <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
-    <ProjectGuid>{88CD4FFA-0F08-4A2A-AC34-FDB3DC69A360}</ProjectGuid>
+    <ProjectGuid>{EDCA6B47-9DA3-4D4D-8312-EDA82DD29948}</ProjectGuid>
     <OutputType>WinExe</OutputType>
-    <RootNamespace>assignment_chef</RootNamespace>
-    <AssemblyName>assignment_chef</AssemblyName>
+    <RootNamespace>Flavor_Crave_System___Chef_Dashboard</RootNamespace>
+    <AssemblyName>Flavor Crave System - Chef Dashboard</AssemblyName>
     <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
     <FileAlignment>512</FileAlignment>
     <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
@@ -33,13 +33,8 @@
     <WarningLevel>4</WarningLevel>
   </PropertyGroup>
   <ItemGroup>
-    <Reference Include="System">
-      <HintPath>C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\System.dll</HintPath>
-    </Reference>
+    <Reference Include="System" />
     <Reference Include="System.Core" />
-    <Reference Include="System.Data.SqlClient, Version=4.6.2.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
-      <HintPath>..\packages\System.Data.SqlClient.4.9.1\lib\net462\System.Data.SqlClient.dll</HintPath>
-    </Reference>
     <Reference Include="System.Xml.Linq" />
     <Reference Include="System.Data.DataSetExtensions" />
     <Reference Include="Microsoft.CSharp" />
@@ -51,26 +46,32 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="Chef.cs" />
-    <Compile Include="ChefMainForm.cs">
+    <Compile Include="Chef Dashboard.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="ChefMainForm.Designer.cs">
-      <DependentUpon>ChefMainForm.cs</DependentUpon>
+    <Compile Include="Chef Dashboard.Designer.cs">
+      <DependentUpon>Chef Dashboard.cs</DependentUpon>
     </Compile>
-    <Compile Include="OrderDetailForm.cs">
+    <Compile Include="DataBaseHelper.cs" />
+    <Compile Include="Inventory Check.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="OrderDetailForm.Designer.cs">
-      <DependentUpon>OrderDetailForm.cs</DependentUpon>
+    <Compile Include="Inventory Check.Designer.cs">
+      <DependentUpon>Inventory Check.cs</DependentUpon>
     </Compile>
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
-    <EmbeddedResource Include="ChefMainForm.resx">
-      <DependentUpon>ChefMainForm.cs</DependentUpon>
+    <Compile Include="UpdateProfileForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UpdateProfileForm.Designer.cs">
+      <DependentUpon>UpdateProfileForm.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Chef Dashboard.resx">
+      <DependentUpon>Chef Dashboard.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="OrderDetailForm.resx">
-      <DependentUpon>OrderDetailForm.cs</DependentUpon>
+    <EmbeddedResource Include="Inventory Check.resx">
+      <DependentUpon>Inventory Check.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>
@@ -81,7 +82,9 @@
       <AutoGen>True</AutoGen>
       <DependentUpon>Resources.resx</DependentUpon>
     </Compile>
-    <None Include="packages.config" />
+    <EmbeddedResource Include="UpdateProfileForm.resx">
+      <DependentUpon>UpdateProfileForm.cs</DependentUpon>
+    </EmbeddedResource>
     <None Include="Properties\Settings.settings">
       <Generator>SettingsSingleFileGenerator</Generator>
       <LastGenOutput>Settings.Designer.cs</LastGenOutput>
