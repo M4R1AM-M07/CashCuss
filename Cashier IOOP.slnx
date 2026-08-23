@@ -1,0 +1,22 @@
+<Solution>
+  <Folder Name="/Cashier Resturant System/">
+    <File Path="App.config" />
+    <File Path="CashierForm.cs" />
+    <File Path="Cashier_CustomerForm.cs" />
+    <File Path="Program_Cashier.cs" />
+  </Folder>
+  <Folder Name="/Cashier Resturant System/Database/">
+    <File Path="DatabaseAssist_Helper.cs" />
+  </Folder>
+  <Folder Name="/Cashier Resturant System/Models/">
+    <File Path="Customer.cs" />
+    <File Path="Order.cs" />
+    <File Path="Receipt.cs" />
+    <File Path="Transaction.cs" />
+  </Folder>
+  <Folder Name="/Cashier Resturant System/Services/">
+    <File Path="PaymentService.cs" />
+    <File Path="ReportService.cs" />
+  </Folder>
+  <Project Path="Cashier IOOP/Cashier IOOP.csproj" />
+</Solution>
